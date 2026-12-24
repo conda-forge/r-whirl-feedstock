@@ -3,7 +3,7 @@
 
 package:
   name: r-whirl
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4e906e0240b61bd5318a5e1bf313759917b21c5fc0c7f33667ddd5adfcb95603
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
